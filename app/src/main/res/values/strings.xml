@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">27Feb</string>
+
+    <!-- Activity main -->
+    <string name = "generate_passwd">Generate Password</string>
+    <string name = "password">Password</string>
+    <string name = "contra">Tu contraseña</string>
+    <string name = "clean">Limpiar</string>
+
+</resources>
